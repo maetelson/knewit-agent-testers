@@ -14,6 +14,9 @@ account. Map and secure storage use web stand-ins, so a plain map or none is exp
 1. Login, terms and onboarding until the home tab.
 2. The three tabs (home, places, my) and the screens they open: place detail,
    search, friends, invite, settings, subscription, visit records.
+2b. Card linking end to end (mock demo account, not a real card): pick 신한카드,
+   then ID `admin`, password `admin`, birth date `00000000`. After it connects,
+   check the summary and sync screens and how the home tab changes with the card data.
 3. Korean text: cut or overflowing labels, wrong line breaks, English left in the UI,
    placeholder text such as "TODO", "undefined", "NaN", raw keys.
 4. Empty, error and loading states, and buttons that do nothing.
@@ -21,5 +24,4 @@ account. Map and secure storage use web stand-ins, so a plain map or none is exp
 
 ## Out of scope (do not report)
 - Missing real map tiles or location prompts (web stand-in).
-- Card linking that cannot finish (mock data).
 - Anything about the browser itself, not the site.

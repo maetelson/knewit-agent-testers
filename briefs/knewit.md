@@ -7,7 +7,7 @@ This file only tells you what the app is and what to look at.
 Knewit (Korean, UI text in Korean) recommends cafes and places near the user,
 based on places they visited and saved, and shows what friends like.
 The site under test is the web preview in mock mode: no real backend, data is
-fixed sample data. Login buttons (Kakao, Apple, Naver) succeed without a real
+fixed sample data. Login buttons (Kakao, Apple) succeed without a real
 account. Map and secure storage use web stand-ins, so a plain map or none is expected.
 
 ## What to check
@@ -25,3 +25,4 @@ account. Map and secure storage use web stand-ins, so a plain map or none is exp
 ## Out of scope (do not report)
 - Missing real map tiles or location prompts (web stand-in).
 - Anything about the browser itself, not the site.
+- Dark mode: the app is light only by design.
